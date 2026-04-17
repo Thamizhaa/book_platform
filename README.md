@@ -31,17 +31,3 @@ A full-stack AI-powered system for exploring books, answering questions using RA
 - **Recommendations** returned using embedding similarity
 
 ---
-book-insight-platform/
- ├── book_platform/
- │    ├── books/
- │    │    ├── models.py
- │    │    ├── views.py
- │    │    ├── urls.py
- │    │    ├── rag.py
- │    │    └── __init__.py
- │    ├── book_platform/
- │    └── manage.py
- ├── db.sqlite3
- ├── index.html
- ├── README.md
- └── venv/ or requirements.txt
